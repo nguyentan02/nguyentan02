@@ -50,12 +50,16 @@ I am currently deepening my knowledge of distributed systems and microservices, 
 - **Learning:** system design, clean architecture, and cloud fundamentals
 
 ## GitHub Statistics
+## GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nguyentan02&show_icons=true&theme=tokyo-night&hide_border=true&bg_color=0D1117" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nguyentan02&layout=compact&theme=tokyo-night&hide_border=true&bg_color=0D1117" alt="Top Languages" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=nguyentan02&show_icons=true&theme=tokyonight&hide_border=true&custom_title=My%20GitHub%20Statistics" alt="GitHub Stats" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=nguyentan02&layout=compact&theme=tokyonight&hide_border=true&custom_title=My%20Programming%20Languages" alt="Top Languages" width="48%" />
 </p>
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=nguyentan02&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 ## Contact
 
 - Email: [tannguyen37065@gmail.com](mailto:tannguyen37065@gmail.com)
