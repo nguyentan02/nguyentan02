@@ -1,66 +1,53 @@
-# Nguyen Duy Tan
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e293b&height=180&section=header&text=Nguyen%20Duy%20Tan&fontSize=42&fontColor=f8fafc&desc=Software%20Engineer%20%C2%B7%20Full-Stack%20Developer&descSize=16&descAlignY=72&fontAlignY=45" alt="Header Banner" />
+</p>
 
-**Software Engineer · Full-Stack Developer**
+<p align="center">
+  Can Tho, Vietnam &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/nguyentan02">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:tannguyen37065@gmail.com">tannguyen37065@gmail.com</a>
+</p>
 
-Can Tho, Vietnam
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-nguyentan02-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/nguyentan02)
-[![Email](https://img.shields.io/badge/Email-tannguyen37065@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:tannguyen37065@gmail.com)
+<p align="center">
+  Full-stack Software Engineer building web applications and scalable backend systems.<br/>
+  Focused on clean architecture, distributed systems, and event-driven microservices.
+</p>
 
 ---
 
-## About
-
-I am a Software Engineer with a full-stack background, building web applications and scalable software systems. I work comfortably across the stack — from responsive user interfaces to backend services and database optimization — with an emphasis on clean, maintainable, well-tested code.
-
-I am currently deepening my knowledge of distributed systems and microservices, and I am open to collaborating on open-source projects.
-
-## Technical Skills
-
-| Category | Technologies |
-|----------|--------------|
-| **Frontend** | HTML5, CSS3, Sass, JavaScript, Vue.js, Angular |
-| **Backend** | Node.js, Java (Spring Boot), C#, Python |
-| **Databases** | PostgreSQL, SQL Server, Oracle, MongoDB |
-| **Practices** | RESTful API design, Clean Architecture, Microservices, Event-driven design |
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white" alt="Sass"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vue.js&logoColor=4FC08D" alt="Vue.js"/>
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular"/>
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white" alt="C#"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoft%20sql%20server&logoColor=white" alt="SQL Server"/>
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle"/>
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
-</p>
-
-## Current Focus
-
-- **Architecture:** designing scalable microservices with event-driven patterns
-- **Backend:** Spring Boot and Node.js best practices
-- **Frontend:** Vue.js and modern component-based design
-- **Data:** query performance tuning and data modeling in PostgreSQL and MongoDB
-- **Learning:** system design, clean architecture, and cloud fundamentals
-
-## GitHub Statistics
-## GitHub Statistics
+<h3 align="center">Tech Stack</h3>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=nguyentan02&show_icons=true&theme=tokyonight&hide_border=true&custom_title=My%20GitHub%20Statistics" alt="GitHub Stats" width="48%" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=nguyentan02&layout=compact&theme=tokyonight&hide_border=true&custom_title=My%20Programming%20Languages" alt="Top Languages" width="48%" />
+  <img src="https://skillicons.dev/icons?i=html,css,sass,js,vue,angular,nodejs,java,spring,cs,py,postgres,mongodb&perline=7" alt="Tech Stack Icons" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=nguyentan02&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <sub>Also working with <b>SQL Server</b>, <b>Oracle</b>, <b>RESTful APIs</b>, <b>Clean Architecture</b>, <b>Microservices</b>, and <b>Event-Driven Design</b>.</sub>
 </p>
-## Contact
 
-- Email: [tannguyen37065@gmail.com](mailto:tannguyen37065@gmail.com)
-- LinkedIn: [linkedin.com/in/nguyentan02](https://linkedin.com/in/nguyentan02)
+---
+
+<h3 align="center">Current Focus</h3>
+
+<table align="center">
+  <tr>
+    <td><b>Architecture</b></td>
+    <td>Scalable microservices & event-driven patterns</td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td>Spring Boot & Node.js best practices</td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td>Vue.js & modern component-based design</td>
+  </tr>
+  <tr>
+    <td><b>Data</b></td>
+    <td>Query tuning & data modeling in PostgreSQL and MongoDB</td>
+  </tr>
+  <tr>
+    <td><b>Learning</b></td>
+    <td>System design, clean architecture, and cloud fundamentals</td>
+  </tr>
+</table>
